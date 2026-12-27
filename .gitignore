@@ -1,3 +1,12 @@
 # Registry backups contain your encrypted account record - never commit them.
 backups/
 *.reg
+
+# Linux private settings and backups
+*.conf.bak
+Windscribe.zip
+Windscribe/
+location.conf
+Windscribe2.conf
+__pycache__/
+*.pyc

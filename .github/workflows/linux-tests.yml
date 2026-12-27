@@ -1,0 +1,33 @@
+name: Linux tests
+
+on:
+  push:
+    paths:
+      - 'linux/**'
+      - '.github/workflows/linux-tests.yml'
+  pull_request:
+    paths:
+      - 'linux/**'
+      - '.github/workflows/linux-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.9', '3.12', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test Linux utility
+        working-directory: linux
+        run: |
+          python3 -m unittest -v
+          bash -n clear-account-record.sh
+          bash clear-account-record.sh --help
