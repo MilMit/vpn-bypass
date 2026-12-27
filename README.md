@@ -16,6 +16,8 @@ A local maintenance and inspection utility for Windscribe desktop account record
 
 ### Linux quick start
 
+For the full installation, all CLI options, backups, restoration, troubleshooting and test results, see the [complete Linux guide](linux/README.md).
+
 ```bash
 git clone https://github.com/MilMit/vpn-bypass.git
 cd vpn-bypass/linux
@@ -45,6 +47,8 @@ python3 -m unittest -v
 - [تغییرات نسخه لینوکس](linux/CHANGELOG.md)
 
 ### اجرای اولیه روی لینوکس
+
+برای نصب مرحله‌به‌مرحله، تمام دستورها و پارامترها، بازیابی بکاپ، عیب‌یابی و نتیجه تست‌ها، [راهنمای کامل فارسی لینوکس](linux/README.fa.md) را ببینید.
 
 ```bash
 git clone https://github.com/MilMit/vpn-bypass.git
